@@ -1,4 +1,29 @@
 window.WORKS = [
+
+{
+  id: "embrace-of-sunlight",
+  year: 2026,
+  title: "볕의 포옹",
+  image: "행복동결건조(볕의 포옹) 1%-2.jpg",
+  details: [
+    "행복동결건조(볕의 포옹) 1%_디테일-2.jpg",
+    "행복동결건조(볕의 포옹) 1%_좌측-2.jpg",
+    "행복동결건조(볕의 포옹) 1%_후면-2.jpg"
+  ],
+  info: "2026"
+},
+{
+  id: "evaporated-happiness",
+  year: 2026,
+  title: "휘발된 행복",
+  image: "휘발된 행복-2-2.jpg",
+  details: [
+    "휘발된 행복 우측.jpg",
+    "휘발된행복 우측-2-2.jpg",
+    "휘발된 행복 뒷면-2.jpg"
+  ],
+  info: "2026"
+},
 {
   id: "there-was-a-bird",
   year: 2026,
