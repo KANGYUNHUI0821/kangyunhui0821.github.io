@@ -3,7 +3,7 @@ window.WORKS = [
   {
     id: "embrace-of-sunlight",
     year: 2026,
-    title: "볕의 포옹",
+    title: "행복동결건조(볕의 포옹) 1%",
     image: "행복동결건조(볕의 포옹) 1%-2.jpg",
     details: [
       "행복동결건조(볕의 포옹) 1%_후면-2.jpg",
